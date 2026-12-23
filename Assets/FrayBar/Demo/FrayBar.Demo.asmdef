@@ -1,0 +1,1 @@
+{ "name": "FrayBar.Demo", "references": ["FrayBar", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem"] }

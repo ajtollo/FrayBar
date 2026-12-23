@@ -1,0 +1,1 @@
+{ "name": "FrayBar.Editor", "references": ["FrayBar", "FrayBar.Demo", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem"], "includePlatforms": ["Editor"] }
