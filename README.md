@@ -6,7 +6,7 @@ Progress bars made of something that wears away from the tip.
 
 The demo is a bomb fuse you have to cut in time, plus four cooldowns.
 
-**[See it moving and read the guide](https://claude.ai/artifact/SzBFzU7QzjyhRjT73rabr7#fray-bar)**
+**[See it moving and read the guide](https://khesir-tech-art-packs.vercel.app/#fray-bar)**
 
 ## Looks
 
